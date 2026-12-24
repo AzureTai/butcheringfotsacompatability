@@ -1,0 +1,84 @@
+[
+  {
+    "op": "replace",
+    "side": "server",
+    "path": "/enabled",
+    "value": true,
+    "file": "butcheringfotsacompatability:itemtypes/butchercreatures/antilopinae/antilopinae.json",
+    "dependsOn": [
+      {
+        "modid": "antilopinae"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "antilopinae-adult-female-*": "butcheringfotsacompatability:deadantilopinae-female-1-dead",
+        "antilopinae-adult-male-*": "butcheringfotsacompatability:deadantilopinae-male-1-dead"
+      }
+    },
+    "file": "antilopinae:entities/animal/mammal/hooved/antilopinae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "antilopinae"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "antilopinae-adult-female-*": "butcheringfotsacompatability:deadantilopinae-female-1-dead",
+        "antilopinae-adult-male-*": "butcheringfotsacompatability:deadantilopinae-male-1-dead"
+      }
+    },
+    "file": "antilopinae:entities/animal/mammal/hooved/antilopinae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "antilopinae"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "antilopinae-baby-*": "butcheringfotsacompatability:deadantilopinae-baby-1-dead"
+      }
+    },
+    "file": "antilopinae:entities/animal/mammal/hooved/antilopinae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "antilopinae"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "antilopinae-baby-*": "butcheringfotsacompatability:deadantilopinae-baby-1-dead"
+      }
+    },
+    "file": "antilopinae:entities/animal/mammal/hooved/antilopinae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "antilopinae"
+      }
+    ]
+  }
+]

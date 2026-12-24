@@ -1,0 +1,314 @@
+[
+  {
+    "op": "replace",
+    "side": "server",
+    "path": "/enabled",
+    "value": true,
+    "file": "butcheringfotsacompatability:itemtypes/butchercreatures/pinnipedia/odobenidae.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      }
+    ]
+  },
+  {
+    "op": "replace",
+    "side": "server",
+    "path": "/enabled",
+    "value": true,
+    "file": "butcheringfotsacompatability:itemtypes/butchercreatures/pinnipedia/otariidae.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      }
+    ]
+  },
+  {
+    "op": "replace",
+    "side": "server",
+    "path": "/enabled",
+    "value": true,
+    "file": "butcheringfotsacompatability:itemtypes/butchercreatures/pinnipedia/phocidae.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      }
+    ]
+  },
+  {
+    "op": "replace",
+    "side": "server",
+    "path": "/enabled",
+    "value": true,
+    "file": "butcheringfotsacompatability:itemtypes/butchercreatures/pinnipedia/pusa.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "odobenidae-adult-female-*": "butcheringfotsacompatability:deadodobenidae-female-1-dead",
+        "odobenidae-adult-male-*": "butcheringfotsacompatability:deadodobenidae-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/odobenidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "odobenidae-adult-female-*": "butcheringfotsacompatability:deadodobenidae-female-1-dead",
+        "odobenidae-adult-male-*": "butcheringfotsacompatability:deadodobenidae-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/odobenidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "odobenidae-baby-*": "butcheringfotsacompatability:deadodobenidae-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/odobenidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "odobenidae-baby-*": "butcheringfotsacompatability:deadodobenidae-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/odobenidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "otariidae-adult-female-*": "butcheringfotsacompatability:deadotariidae-female-1-dead",
+        "otariidae-adult-male-*": "butcheringfotsacompatability:deadotariidae-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/otariidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "otariidae-adult-female-*": "butcheringfotsacompatability:deadotariidae-female-1-dead",
+        "otariidae-adult-male-*": "butcheringfotsacompatability:deadotariidae-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/otariidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "otariidae-baby-*": "butcheringfotsacompatability:deadotariidae-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/otariidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "otariidae-baby-*": "butcheringfotsacompatability:deadotariidae-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/otariidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "phocidae-adult-female-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-female-1-dead",
+        "phocidae-adult-male-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-male-1-dead",
+        "phocidae-adult-female-pusa*": "butcheringfotsacompatability:deadpusa-female-1-dead",
+        "phocidae-adult-male-pusa*": "butcheringfotsacompatability:deadpusa-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/phocidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "phocidae-adult-female-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-female-1-dead",
+        "phocidae-adult-male-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-male-1-dead",
+        "phocidae-adult-female-pusa*": "butcheringfotsacompatability:deadpusa-female-1-dead",
+        "phocidae-adult-male-pusa*": "butcheringfotsacompatability:deadpusa-male-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/phocidae-adult.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "phocidae-baby-*-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-baby-1-dead",
+        "phocidae-baby-*-pusa*": "butcheringfotsacompatability:deadpusa-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/phocidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "side": "server",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "butcherable",
+      "itemByType": {
+        "phocidae-baby-*-erignathusbarbatus": "butcheringfotsacompatability:deadphocidae-baby-1-dead",
+        "phocidae-baby-*-pusa*": "butcheringfotsacompatability:deadpusa-baby-1-dead"
+      }
+    },
+    "file": "pinnipedia:entities/animal/mammal/phocidae-baby.json",
+    "dependsOn": [
+      {
+        "modid": "pinnipedia"
+      },
+      {
+        "modid": "pinnipedbutchering",
+        "invert": true
+      }
+    ]
+  }
+]
